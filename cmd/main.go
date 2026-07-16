@@ -2,15 +2,17 @@ package main
 
 import "fmt"
 
-const appName = "AI Support Platform"
-const appvVrision = 1.0
+const (
+	appName    = "AI Support Platform"
+	appVersion = "v0.1.0"
+)
 
 func main() {
-	printBanner(appName, appvVrision)
+	printBanner()
 }
 
-func printBanner(appName string, appvVrision float64) {
-	fmt.Println("Appliction started successfully....")
-	fmt.Println("Appliction name is", appName)
-	fmt.Println("Appliction version is", appvVrision)
+func printBanner() {
+	fmt.Println("Application started successfully....")
+	fmt.Println("Application name is", appName)
+	fmt.Println("Application version is", appVersion)
 }
